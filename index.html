@@ -7,17 +7,19 @@
         <style>  /*--Adding style inside head section this where css comes*/
 
             body{
-              background-color: darkblue;
+              background-color: #102175;
             }
 
-              /*Main Heading*/
-              h1{
+              /* combined Heading of same format*/
+              h1, h2, ui, li{
                 color: white;
                 text-align: center;
               }
 
-              /*Paragraph*/
-              p{
+
+              /*Paragraph and list font*/
+              p, ui, li{
+                color: white;
                 font-size: 20px;
                 text-align: center;
               }
@@ -26,8 +28,17 @@
   
   <body>  <!--Contents of your webpage-->
       <h1>Welcome to Snehal Salve's Profile</h1>  <!--Main heading-->
-      <h2>I am SRE/DEVOPS Engineer</h2> <!--Sub heading-->
-      <p>I work in MNC, I have 5+ years experience. Below are my skill set</p>  <!-- creates paragraph-->
+      <p>I am SRE/DEVOPS Engineer working in MNC, I have 5+ years experience.</p>  <!-- creates paragraph-->
+
+      <h2>Technical Skills</h2>  <!--Sub-heading-->
+      <ul>  <!--Creates an unordered list-->
+          <li>AWS</li> <!--creates ordered list-->
+          <li>Linux</li>
+          <li>Bash</li>
+          <li>Git</li>
+          <li>Github Actions</li>
+          <li>Terraform</li>
+      </ul>
   </body>
 
 </html>  <!--Ends the HTML document-->
