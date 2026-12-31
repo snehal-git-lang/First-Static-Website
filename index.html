@@ -7,29 +7,44 @@
         <style>  /*--Adding style inside head section this where css comes*/
 
             body{
-              background-color: #6A6AD9;
+              background-color: blue;
+              font-family: Arial, sans-serif; /* Added for cleaner text*/
             }
 
-              /* combined Heading of same format*/
+              /* Combined Heading sharing same color*/
               h1, h2{
                 color: white;
                 text-align: center;
               }
 
+              h1{
+                text-align: center;
+              }
 
               /*Paragraph and list font*/
-
               p{
                 color: white;
                 text-align: center;
                 font-size: 20px
               }
-              
+
               ui, li{
                 color: white;
-                font-size: 18px;  
+                font-size: 16px;  
               }
-          
+
+            /*Button styling*/
+              .button{
+                transition-duration = 0.4s;
+                padding: 10px, 20px;
+                font-size: 16px;
+                cursor: pointer;
+              }
+
+              .button:hover{
+                background-color: green;
+                color: white;
+              }
         </style>
   </head>
   
@@ -46,6 +61,18 @@
           <li>Github Actions</li>
           <li>Terraform</li>
       </ul>
+
+      <!--Added class="button" so your CSS applies-->
+      <button class="button" onclick = "showContact()">
+          Contact Details
+      </button>
+
+      <!--Added basic Javascript so the button works-->
+      <script>
+        function showContact(){
+            alert("Email: snehalsalve73@gmail.com | LinkedIn: ");
+        }
+      </script>
   </body>
 
 </html>  <!--Ends the HTML document-->
